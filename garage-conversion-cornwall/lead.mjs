@@ -1,1 +1,67 @@
-Y29uc3QgYXR0cmlidXRpb25LZXlzID0gWwogICdnY2xpZCcsICdnYnJhaWQnLCAnd2JyYWlkJywgJ3V0bV9zb3VyY2UnLCAndXRtX21lZGl1bScsCiAgJ3V0bV9jYW1wYWlnbicsICd1dG1fdGVybScsICd1dG1fY29udGVudCcsICdhZGdyb3VwJywKXTsKY29uc3QgYXR0cmlidXRpb25LZXkgPSAnd3Jlbl9jb3Jud2FsbF9hdHRyaWJ1dGlvbic7CmNvbnN0IGZvcm1GaWVsZHMgPSB7CiAgaGVybzogWyduYW1lJywgJ2VtYWlsJywgJ3Bob25lJywgJ3Bvc3Rjb2RlJywgJ2FkZHJlc3MnLCAnY2l0eSddLAogICdmaW5hbC1jdGEnOiBbJ25hbWUnLCAnZW1haWwnLCAncGhvbmUnLCAncG9zdGNvZGUnLCAnYWRkcmVzcycsICdjaXR5J10sCiAgJ2V4aXQtcG9wdXAnOiBbJ25hbWUnLCAncGhvbmUnXSwKfTsKCmV4cG9ydCBmdW5jdGlvbiBjYXB0dXJlQXR0cmlidXRpb24odXJsLCBzdG9yYWdlLCBjb29raWUgPSAnJykgewogIGNvbnN0IHBhcmFtcyA9IG5ldyBVUkwodXJsKS5zZWFyY2hQYXJhbXM7CiAgY29uc3QgY3VycmVudCA9IE9iamVjdC5mcm9tRW50cmllcyhhdHRyaWJ1dGlvbktleXMuZmxhdE1hcCgoa2V5KSA9PiB7CiAgICBjb25zdCB2YWx1ZSA9IHBhcmFtcy5nZXQoa2V5KT8udHJpbSgpOwogICAgcmV0dXJuIHZhbHVlID8gW1trZXksIHZhbHVlXV0gOiBbXTsKICB9KSk7CiAgaWYgKE9iamVjdC5rZXlzKGN1cnJlbnQpLmxlbmd0aCkgewogICAgdHJ5IHsgc3RvcmFnZS5zZXRJdGVtKGF0dHJpYnV0aW9uS2V5LCBKU09OLnN0cmluZ2lmeShjdXJyZW50KSk7IH0gY2F0Y2gge30KICAgIHJldHVybiBjdXJyZW50OwogIH0KICBsZXQgc2F2ZWQ7CiAgdHJ5IHsgc2F2ZWQgPSBKU09OLnBhcnNlKHN0b3JhZ2UuZ2V0SXRlbShhdHRyaWJ1dGlvbktleSkpOyB9IGNhdGNoIHt9CiAgaWYgKCFzYXZlZCkgewogICAgY29uc3QgZW50cnkgPSBjb29raWUuc3BsaXQoJzsnKS5tYXAoKHBhcnQpID0+IHBhcnQudHJpbSgpKQogICAgICAuZmluZCgocGFydCkgPT4gcGFydC5zdGFydHNXaXRoKGF0dHJpYnV0aW9uS2V5ICsgJz0nKSk7CiAgICB0cnkgeyBzYXZlZCA9IEpTT04ucGFyc2UoZGVjb2RlVVJJQ29tcG9uZW50KGVudHJ5Py5zbGljZShhdHRyaWJ1dGlvbktleS5sZW5ndGggKyAxKSkpOyB9IGNhdGNoIHt9CiAgfQogIHJldHVybiBPYmplY3QuZnJvbUVudHJpZXMoYXR0cmlidXRpb25LZXlzLmZsYXRNYXAoKGtleSkgPT4KICAgIHR5cGVvZiBzYXZlZD8uW2tleV0gPT09ICdzdHJpbmcnID8gW1trZXksIHNhdmVkW2tleV1dXSA6IFtdKSk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBhdHRyaWJ1dGlvbkNvb2tpZShhdHRyaWJ1dGlvbikgewogIHJldHVybiBhdHRyaWJ1dGlvbktleSArICc9JyArIGVuY29kZVVSSUNvbXBvbmVudChKU09OLnN0cmluZ2lmeShhdHRyaWJ1dGlvbikpCiAgICArICc7IE1heC1BZ2U9Nzc3NjAwMDsgUGF0aD0vZ2FyYWdlLWNvbnZlcnNpb24tY29ybndhbGwvOyBTYW1lU2l0ZT1MYXg7IFNlY3VyZSc7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzdWJtaXRMZWFkKHsgZmllbGRzLCBmb3JtLCBhdHRyaWJ1dGlvbiwgcGFnZSB9LCBjb250ZXh0ID0gd2luZG93KSB7CiAgaWYgKCFPYmplY3QuaGFzT3duKGZvcm1GaWVsZHMsIGZvcm0pKSB0aHJvdyBuZXcgVHlwZUVycm9yKCdVbmtub3duIGdhcmFnZSBsZWFkIGZvcm0nKTsKICBjb25zdCBkZXRhaWxzID0gT2JqZWN0LmZyb21FbnRyaWVzKGZvcm1GaWVsZHNbZm9ybV0ubWFwKChrZXkpID0+IFtrZXksIGZpZWxkcy5nZXQoa2V5KV0pKTsKICBjb25zdCBjYW1wYWlnbiA9IE9iamVjdC5mcm9tRW50cmllcyhhdHRyaWJ1dGlvbktleXMuZmxhdE1hcCgoa2V5KSA9PgogICAgYXR0cmlidXRpb25ba2V5XSA/IFtba2V5LCBhdHRyaWJ1dGlvbltrZXldXV0gOiBbXSkpOwogIGNvbnN0IHNvdXJjZSA9IGNhbXBhaWduLnV0bV9zb3VyY2UgfHwgKGNhbXBhaWduLmdjbGlkID8gJ2dvb2dsZScgOiAnJyk7CiAgY29uc3QgbGVhZCA9IHsKICAgIGV2ZW50X2lkOiBjb250ZXh0LmNyeXB0by5yYW5kb21VVUlEKCksCiAgICBvZmZlcjogJ2dhcmFnZS1jb252ZXJzaW9uLWFjLWluY2x1ZGVkJywKICAgIGNoYW5uZWw6IHNvdXJjZSwKICB9OwogIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgY29udGV4dC5mZXRjaCgnL2FwaS9nYXJhZ2UtY29ybndhbGwtbGVhZCcsIHsKICAgIG1ldGhvZDogJ1BPU1QnLAogICAgaGVhZGVyczogeyAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL2pzb24nIH0sCiAgICBib2R5OiBKU09OLnN0cmluZ2lmeSh7IC4uLmRldGFpbHMsIC4uLmNhbXBhaWduLCAuLi5sZWFkLCBzb3VyY2UsIGZvcm0sIHBhZ2UgfSksCiAgfSk7CiAgaWYgKCFyZXNwb25zZS5vaykgcmV0dXJuIGZhbHNlOwogIGNvbnN0IHJlc3VsdCA9IGF3YWl0IHJlc3BvbnNlLmpzb24oKS5jYXRjaCgoKSA9PiBudWxsKTsKICBpZiAocmVzdWx0Py5xYSA9PT0gdHJ1ZSkgewogICAgY29udGV4dC5sb2NhdGlvbi5hc3NpZ24oJy9nYXJhZ2UtY29udmVyc2lvbi90aGFuay15b3UvJyk7CiAgICByZXR1cm4gdHJ1ZTsKICB9CiAgdHJ5IHsKICAgIGNvbnRleHQuc2Vzc2lvblN0b3JhZ2Uuc2V0SXRlbSgnd3Jlbl9sZWFkX2dhcmFnZScsIEpTT04uc3RyaW5naWZ5KHsKICAgICAgLi4ubGVhZCwgdHM6IERhdGUubm93KCksIGZpcmVkOiBmYWxzZSwKICAgIH0pKTsKICB9IGNhdGNoIHt9CiAgY29udGV4dC5sb2NhdGlvbi5hc3NpZ24oJy9nYXJhZ2UtY29udmVyc2lvbi90aGFuay15b3UvJyk7CiAgcmV0dXJuIHRydWU7Cn0K
+const attributionKeys = [
+  'gclid', 'gbraid', 'wbraid', 'utm_source', 'utm_medium',
+  'utm_campaign', 'utm_term', 'utm_content', 'adgroup',
+];
+const attributionKey = 'wren_cornwall_attribution';
+const formFields = {
+  hero: ['name', 'email', 'phone', 'postcode', 'address', 'city'],
+  'final-cta': ['name', 'email', 'phone', 'postcode', 'address', 'city'],
+  'exit-popup': ['name', 'phone'],
+};
+
+export function captureAttribution(url, storage, cookie = '') {
+  const params = new URL(url).searchParams;
+  const current = Object.fromEntries(attributionKeys.flatMap((key) => {
+    const value = params.get(key)?.trim();
+    return value ? [[key, value]] : [];
+  }));
+  if (Object.keys(current).length) {
+    try { storage.setItem(attributionKey, JSON.stringify(current)); } catch {}
+    return current;
+  }
+  let saved;
+  try { saved = JSON.parse(storage.getItem(attributionKey)); } catch {}
+  if (!saved) {
+    const entry = cookie.split(';').map((part) => part.trim())
+      .find((part) => part.startsWith(attributionKey + '='));
+    try { saved = JSON.parse(decodeURIComponent(entry?.slice(attributionKey.length + 1))); } catch {}
+  }
+  return Object.fromEntries(attributionKeys.flatMap((key) =>
+    typeof saved?.[key] === 'string' ? [[key, saved[key]]] : []));
+}
+
+export function attributionCookie(attribution) {
+  return attributionKey + '=' + encodeURIComponent(JSON.stringify(attribution))
+    + '; Max-Age=7776000; Path=/garage-conversion-cornwall/; SameSite=Lax; Secure';
+}
+
+export async function submitLead({ fields, form, attribution, page }, context = window) {
+  if (!Object.hasOwn(formFields, form)) throw new TypeError('Unknown garage lead form');
+  const details = Object.fromEntries(formFields[form].map((key) => [key, fields.get(key)]));
+  const campaign = Object.fromEntries(attributionKeys.flatMap((key) =>
+    attribution[key] ? [[key, attribution[key]]] : []));
+  const source = campaign.utm_source || (campaign.gclid ? 'google' : '');
+  const lead = {
+    event_id: context.crypto.randomUUID(),
+    offer: 'garage-conversion-ac-included',
+    channel: source,
+  };
+  const response = await context.fetch('/api/garage-cornwall-lead', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ ...details, ...campaign, ...lead, source, form, page }),
+  });
+  if (!response.ok) return false;
+  const result = await response.json().catch(() => null);
+  if (result?.qa === true) {
+    context.location.assign('/garage-conversion/thank-you/');
+    return true;
+  }
+  try {
+    context.sessionStorage.setItem('wren_lead_garage', JSON.stringify({
+      ...lead, ts: Date.now(), fired: false,
+    }));
+  } catch {}
+  context.location.assign('/garage-conversion/thank-you/');
+  return true;
+}
