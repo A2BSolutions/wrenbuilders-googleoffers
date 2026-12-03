@@ -17,7 +17,9 @@ function receiver(value) {
   try {
     const url = new URL(value);
     if (url.origin === 'https://services.leadconnectorhq.com' && !url.username &&
-      !url.password && !url.search && !url.hash && /^\/hooks\/[^/]+\/webhook-trigger\/[^/]+$/.test(url.pathname)) {
+      !url.password && !url.search && !url.hash &&
+      /^\/hooks\/umsacBjS6we0WPzRhMZz\/webhook-trigger\/[A-Za-z0-9_-]{16,128}\/?$/.test(url.pathname) &&
+      !/\/(?:aa8407d1|39fc8a16)-/i.test(url.pathname)) {
       return url;
     }
   } catch {}
@@ -55,7 +57,7 @@ module.exports = async function cornwallLead(req, res) {
   const production = env.VERCEL_ENV === 'production';
   const enabled = production ? env.CORNWALL_LEAD_CAPTURE_ENABLED === 'true' :
     env.VERCEL_ENV === 'preview' && env.CORNWALL_QA_CAPTURE_ENABLED === 'true';
-  const webhook = receiver(production ? env.GHL_CORNWALL_WEBHOOK_URL : env.GHL_CORNWALL_QA_WEBHOOK_URL);
+  const webhook = receiver(production ? env.GHL_CORNWALL_V2_WEBHOOK_URL : env.GHL_CORNWALL_QA_WEBHOOK_URL);
   if (!enabled || !webhook) {
     return send(res, 503, { ok: false });
   }
