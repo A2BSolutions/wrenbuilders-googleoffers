@@ -3,6 +3,7 @@ const attributionKeys = [
   'utm_campaign', 'utm_term', 'utm_content', 'adgroup',
 ];
 const attributionKey = 'wren_cornwall_attribution';
+const thankYouPath = '/garage-conversion-cornwall/thank-you/';
 const formFields = {
   hero: ['name', 'email', 'phone', 'postcode', 'address', 'city'],
   'final-cta': ['name', 'email', 'phone', 'postcode', 'address', 'city'],
@@ -54,14 +55,14 @@ export async function submitLead({ fields, form, attribution, page }, context = 
   if (!response.ok) return false;
   const result = await response.json().catch(() => null);
   if (result?.qa === true) {
-    context.location.assign('/garage-conversion/thank-you/');
+    context.location.assign(thankYouPath);
     return true;
   }
   try {
-    context.sessionStorage.setItem('wren_lead_garage', JSON.stringify({
+    context.sessionStorage.setItem('wren_lead_garage_cornwall', JSON.stringify({
       ...lead, ts: Date.now(), fired: false,
     }));
   } catch {}
-  context.location.assign('/garage-conversion/thank-you/');
+  context.location.assign(thankYouPath);
   return true;
 }
