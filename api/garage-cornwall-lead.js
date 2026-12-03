@@ -1,1 +1,88 @@
-J3VzZSBzdHJpY3QnOwoKY29uc3QgcWFOYW1lID0gJ0EyQiBURVNUIFdSRU4gR0MgVjInOwpjb25zdCBxYVBob25lID0gJzQ0NzcwMDkwMDEwMCc7CmNvbnN0IGZpZWxkcyA9IFsnbmFtZScsICdlbWFpbCcsICdwaG9uZScsICdhZGRyZXNzJywgJ2NpdHknLCAncG9zdGNvZGUnLCAncGFnZScsCiAgJ2V2ZW50X2lkJywgJ2Zvcm0nLCAnZ2NsaWQnLCAnZ2JyYWlkJywgJ3dicmFpZCcsICd1dG1fc291cmNlJywgJ3V0bV9tZWRpdW0nLAogICd1dG1fY2FtcGFpZ24nLCAndXRtX3Rlcm0nLCAndXRtX2NvbnRlbnQnLCAnYWRncm91cCddOwoKZnVuY3Rpb24gc2VuZChyZXMsIHN0YXR1cywgYm9keSkgewogIHJlcy5zdGF0dXNDb2RlID0gc3RhdHVzOwogIHJlcy5zZXRIZWFkZXIoJ0NvbnRlbnQtVHlwZScsICdhcHBsaWNhdGlvbi9qc29uOyBjaGFyc2V0PXV0Zi04Jyk7CiAgcmVzLnNldEhlYWRlcignQ2FjaGUtQ29udHJvbCcsICduby1zdG9yZScpOwogIHJlcy5lbmQoSlNPTi5zdHJpbmdpZnkoYm9keSkpOwp9CgpmdW5jdGlvbiByZWNlaXZlcihlbnYpIHsKICB0cnkgewogICAgY29uc3QgdXJsID0gbmV3IFVSTChlbnYuR0hMX0NPUk5XQUxMX1FBX1dFQkhPT0tfVVJMKTsKICAgIGlmICh1cmwub3JpZ2luID09PSAnaHR0cHM6Ly9zZXJ2aWNlcy5sZWFkY29ubmVjdG9yaHEuY29tJyAmJiAhdXJsLnVzZXJuYW1lICYmCiAgICAgICF1cmwucGFzc3dvcmQgJiYgIXVybC5zZWFyY2ggJiYgIXVybC5oYXNoICYmIC9eXC9ob29rc1wvW14vXStcL3dlYmhvb2stdHJpZ2dlclwvW14vXSskLy50ZXN0KHVybC5wYXRobmFtZSkpIHsKICAgICAgcmV0dXJuIHVybDsKICAgIH0KICB9IGNhdGNoIHt9CiAgcmV0dXJuIG51bGw7Cn0KCm1vZHVsZS5leHBvcnRzID0gYXN5bmMgZnVuY3Rpb24gY29ybndhbGxRYUxlYWQocmVxLCByZXMpIHsKICBpZiAocmVxLm1ldGhvZCAhPT0gJ1BPU1QnKSB7CiAgICByZXMuc2V0SGVhZGVyKCdBbGxvdycsICdQT1NUJyk7CiAgICByZXR1cm4gc2VuZChyZXMsIDQwNSwgeyBvazogZmFsc2UgfSk7CiAgfQoKICBjb25zdCBlbnYgPSBwcm9jZXNzLmVudjsKICBjb25zdCB3ZWJob29rID0gcmVjZWl2ZXIoZW52KTsKICBpZiAoZW52LlZFUkNFTF9FTlYgIT09ICdwcmV2aWV3JyB8fCBlbnYuQ09STldBTExfUUFfQ0FQVFVSRV9FTkFCTEVEICE9PSAndHJ1ZScgfHwgIXdlYmhvb2spIHsKICAgIHJldHVybiBzZW5kKHJlcywgNTAzLCB7IG9rOiBmYWxzZSB9KTsKICB9CgogIGNvbnN0IG9yaWdpbiA9IGBodHRwczovLyR7cmVxLmhlYWRlcnMuaG9zdH1gOwogIGlmIChyZXEuaGVhZGVycy5vcmlnaW4gIT09IG9yaWdpbikgcmV0dXJuIHNlbmQocmVzLCA0MDMsIHsgb2s6IGZhbHNlIH0pOwogIGlmICghL15hcHBsaWNhdGlvblwvanNvbig/OlxzKjt8JCkvaS50ZXN0KHJlcS5oZWFkZXJzWydjb250ZW50LXR5cGUnXSB8fCAnJykpIHsKICAgIHJldHVybiBzZW5kKHJlcywgNDE1LCB7IG9rOiBmYWxzZSB9KTsKICB9CiAgaWYgKE51bWJlcihyZXEuaGVhZGVyc1snY29udGVudC1sZW5ndGgnXSkgPiA4MTkyKSByZXR1cm4gc2VuZChyZXMsIDQxMywgeyBvazogZmFsc2UgfSk7CgogIGxldCBpbnB1dDsKICBsZXQgcGFnZTsKICB0cnkgewogICAgaW5wdXQgPSB0eXBlb2YgcmVxLmJvZHkgPT09ICdzdHJpbmcnID8gSlNPTi5wYXJzZShyZXEuYm9keSkgOiByZXEuYm9keTsKICAgIHBhZ2UgPSBuZXcgVVJMKGlucHV0LnBhZ2UpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIHNlbmQocmVzLCA0MDAsIHsgb2s6IGZhbHNlIH0pOwogIH0KICBpZiAocGFnZS5vcmlnaW4gIT09IG9yaWdpbiB8fCBwYWdlLnBhdGhuYW1lICE9PSAnL2dhcmFnZS1jb252ZXJzaW9uLWNvcm53YWxsLycgfHwKICAgIGlucHV0Lm5hbWUgIT09IHFhTmFtZSB8fCAhWydoZXJvJywgJ2ZpbmFsLWN0YScsICdleGl0LXBvcHVwJ10uaW5jbHVkZXMoaW5wdXQuZm9ybSkgfHwKICAgICEvXjA3NzAwOTAwMTAwJHxeNDQ3NzAwOTAwMTAwJC8udGVzdChTdHJpbmcoaW5wdXQucGhvbmUpLnJlcGxhY2UoL1xEL2csICcnKSkgfHwKICAgIGlucHV0LmdjbGlkICE9PSAnVEVTVC1XUkVOLUdDJyB8fCAhL15bXGRhLWYtXXszNn0kL2kudGVzdChpbnB1dC5ldmVudF9pZCB8fCAnJykpIHsKICAgIHJldHVybiBzZW5kKHJlcywgNDAwLCB7IG9rOiBmYWxzZSB9KTsKICB9CiAgaWYgKGlucHV0LmZvcm0gIT09ICdleGl0LXBvcHVwJyAmJiAoCiAgICBpbnB1dC5lbWFpbCAhPT0gJ3Rlc3RAZXhhbXBsZS5jb20nIHx8IGlucHV0LmFkZHJlc3MgIT09ICcxIFRlc3QgU3RyZWV0JyB8fAogICAgaW5wdXQuY2l0eSAhPT0gJ1RydXJvJyB8fCAhL15UUjEgPzFBQSQvaS50ZXN0KGlucHV0LnBvc3Rjb2RlIHx8ICcnKQogICkpIHJldHVybiBzZW5kKHJlcywgNDAwLCB7IG9rOiBmYWxzZSB9KTsKCiAgY29uc3QgcGF5bG9hZCA9IE9iamVjdC5mcm9tRW50cmllcyhmaWVsZHMubWFwKChrZXkpID0+IFsKICAgIGtleSwgdHlwZW9mIGlucHV0W2tleV0gPT09ICdzdHJpbmcnID8gaW5wdXRba2V5XS50cmltKCkuc2xpY2UoMCwga2V5ID09PSAncGFnZScgPyAyMDQ4IDogMjU2KSA6ICcnLAogIF0pKTsKICBmb3IgKGNvbnN0IGZpZWxkIG9mIFsnZW1haWwnLCAnYWRkcmVzcycsICdjaXR5JywgJ3Bvc3Rjb2RlJ10pIHsKICAgIGlmIChpbnB1dC5mb3JtID09PSAnZXhpdC1wb3B1cCcpIHBheWxvYWRbZmllbGRdID0gJyc7CiAgfQogIHBheWxvYWQucGhvbmUgPSAnKycgKyBxYVBob25lOwogIHBheWxvYWQuc291cmNlID0gcGF5bG9hZC51dG1fc291cmNlIHx8ICdnb29nbGUnOwogIHBheWxvYWQuY2hhbm5lbCA9IHBheWxvYWQuc291cmNlOwogIHBheWxvYWQub2ZmZXIgPSAnZ2FyYWdlLWNvbnZlcnNpb24tYWMtaW5jbHVkZWQnOwogIHRyeSB7CiAgICBjb25zdCB1cHN0cmVhbSA9IGF3YWl0IGZldGNoKHdlYmhvb2ssIHsKICAgICAgbWV0aG9kOiAnUE9TVCcsCiAgICAgIGhlYWRlcnM6IHsgJ0NvbnRlbnQtVHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJyB9LAogICAgICBib2R5OiBKU09OLnN0cmluZ2lmeShwYXlsb2FkKSwKICAgICAgcmVkaXJlY3Q6ICdlcnJvcicsCiAgICAgIHNpZ25hbDogQWJvcnRTaWduYWwudGltZW91dCg4MDAwKSwKICAgIH0pOwogICAgYXdhaXQgdXBzdHJlYW0uYm9keT8uY2FuY2VsKCk7CiAgICByZXR1cm4gc2VuZChyZXMsIHVwc3RyZWFtLm9rID8gMjAwIDogNTAyLCB1cHN0cmVhbS5vayA/IHsgb2s6IHRydWUsIHFhOiB0cnVlIH0gOiB7IG9rOiBmYWxzZSB9KTsKICB9IGNhdGNoIHsKICAgIHJldHVybiBzZW5kKHJlcywgNTAyLCB7IG9rOiBmYWxzZSB9KTsKICB9Cn07Cg==
+'use strict';
+
+const qaName = 'A2B TEST WREN GC V2';
+const qaPhone = '447700900100';
+const fields = ['name', 'email', 'phone', 'address', 'city', 'postcode', 'page',
+  'event_id', 'form', 'gclid', 'gbraid', 'wbraid', 'utm_source', 'utm_medium',
+  'utm_campaign', 'utm_term', 'utm_content', 'adgroup'];
+
+function send(res, status, body) {
+  res.statusCode = status;
+  res.setHeader('Content-Type', 'application/json; charset=utf-8');
+  res.setHeader('Cache-Control', 'no-store');
+  res.end(JSON.stringify(body));
+}
+
+function receiver(env) {
+  try {
+    const url = new URL(env.GHL_CORNWALL_QA_WEBHOOK_URL);
+    if (url.origin === 'https://services.leadconnectorhq.com' && !url.username &&
+      !url.password && !url.search && !url.hash && /^\/hooks\/[^/]+\/webhook-trigger\/[^/]+$/.test(url.pathname)) {
+      return url;
+    }
+  } catch {}
+  return null;
+}
+
+module.exports = async function cornwallQaLead(req, res) {
+  if (req.method !== 'POST') {
+    res.setHeader('Allow', 'POST');
+    return send(res, 405, { ok: false });
+  }
+
+  const env = process.env;
+  const webhook = receiver(env);
+  if (env.VERCEL_ENV !== 'preview' || env.CORNWALL_QA_CAPTURE_ENABLED !== 'true' || !webhook) {
+    return send(res, 503, { ok: false });
+  }
+
+  const origin = `https://${req.headers.host}`;
+  if (req.headers.origin !== origin) return send(res, 403, { ok: false });
+  if (!/^application\/json(?:\s*;|$)/i.test(req.headers['content-type'] || '')) {
+    return send(res, 415, { ok: false });
+  }
+  if (Number(req.headers['content-length']) > 8192) return send(res, 413, { ok: false });
+
+  let input;
+  let page;
+  try {
+    input = typeof req.body === 'string' ? JSON.parse(req.body) : req.body;
+    page = new URL(input.page);
+  } catch {
+    return send(res, 400, { ok: false });
+  }
+  if (page.origin !== origin || page.pathname !== '/garage-conversion-cornwall/' ||
+    input.name !== qaName || !['hero', 'final-cta', 'exit-popup'].includes(input.form) ||
+    !/^07700900100$|^447700900100$/.test(String(input.phone).replace(/\D/g, '')) ||
+    input.gclid !== 'TEST-WREN-GC' || !/^[\da-f-]{36}$/i.test(input.event_id || '')) {
+    return send(res, 400, { ok: false });
+  }
+  if (input.form !== 'exit-popup' && (
+    input.email !== 'test@example.com' || input.address !== '1 Test Street' ||
+    input.city !== 'Truro' || !/^TR1 ?1AA$/i.test(input.postcode || '')
+  )) return send(res, 400, { ok: false });
+
+  const payload = Object.fromEntries(fields.map((key) => [
+    key, typeof input[key] === 'string' ? input[key].trim().slice(0, key === 'page' ? 2048 : 256) : '',
+  ]));
+  for (const field of ['email', 'address', 'city', 'postcode']) {
+    if (input.form === 'exit-popup') payload[field] = '';
+  }
+  payload.phone = '+' + qaPhone;
+  payload.source = payload.utm_source || 'google';
+  payload.channel = payload.source;
+  payload.offer = 'garage-conversion-ac-included';
+  try {
+    const upstream = await fetch(webhook, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+      redirect: 'error',
+      signal: AbortSignal.timeout(8000),
+    });
+    await upstream.body?.cancel();
+    return send(res, upstream.ok ? 200 : 502, upstream.ok ? { ok: true, qa: true } : { ok: false });
+  } catch {
+    return send(res, 502, { ok: false });
+  }
+};
