@@ -49,7 +49,7 @@ for (const form of ['hero', 'final-cta', 'exit-popup']) {
     assert.equal(body.name, fields.get('name'));
     assert.equal(body.phone, fields.get('phone'));
     for (const key of ['email', 'address', 'city', 'postcode']) {
-      assert.equal(body[key], form === 'exit-popup' ? undefined : fields.get(key));
+      assert.equal(body[key], fields.get(key));
     }
     assert.equal(body.unexpected, undefined);
     const record = JSON.parse(values.get('wren_lead_garage'));

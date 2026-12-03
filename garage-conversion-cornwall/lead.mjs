@@ -4,11 +4,8 @@ const attributionKeys = [
 ];
 const attributionKey = 'wren_cornwall_attribution';
 const thankYouPath = '/garage-conversion/thank-you/';
-const formFields = {
-  hero: ['name', 'email', 'phone', 'postcode', 'address', 'city'],
-  'final-cta': ['name', 'email', 'phone', 'postcode', 'address', 'city'],
-  'exit-popup': ['name', 'phone'],
-};
+const formOrigins = new Set(['hero', 'final-cta', 'exit-popup']);
+const formFields = ['name', 'email', 'phone', 'postcode', 'address', 'city'];
 
 export function captureAttribution(url, storage, cookie = '') {
   const params = new URL(url).searchParams;
@@ -37,8 +34,8 @@ export function attributionCookie(attribution) {
 }
 
 export async function submitLead({ fields, form, attribution, page }, context = window) {
-  if (!Object.hasOwn(formFields, form)) throw new TypeError('Unknown garage lead form');
-  const details = Object.fromEntries(formFields[form].map((key) => [key, fields.get(key)]));
+  if (!formOrigins.has(form)) throw new TypeError('Unknown garage lead form');
+  const details = Object.fromEntries(formFields.map((key) => [key, fields.get(key)]));
   const campaign = Object.fromEntries(attributionKeys.flatMap((key) =>
     attribution[key] ? [[key, attribution[key]]] : []));
   const source = campaign.utm_source || (campaign.gclid ? 'google' : '');
