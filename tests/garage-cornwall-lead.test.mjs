@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import { attributionCookie, captureAttribution, submitLead } from '../garage-conversion-cornwall/lead.mjs';
 
 const page = 'https://go.wren-builders.online/garage-conversion-cornwall/';
-const thankYou = '/garage-conversion/thank-you/';
+const thankYou = '/garage-conversion-cornwall/thank-you/';
 const params = new URLSearchParams({
   utm_source: 'partner', utm_medium: 'cpc', utm_campaign: 'campaign',
   utm_term: 'garage', utm_content: 'creative', adgroup: 'group',
@@ -52,8 +52,10 @@ for (const form of ['hero', 'final-cta', 'exit-popup']) {
       assert.equal(body[key], form === 'exit-popup' ? undefined : fields.get(key));
     }
     assert.equal(body.unexpected, undefined);
-    const record = JSON.parse(values.get('wren_lead_garage'));
-    const deployedContract = readFileSync(new URL('../garage-conversion/thank-you/index.html', import.meta.url), 'utf8');
+    const record = JSON.parse(values.get('wren_lead_garage_cornwall'));
+    const deployedContract = readFileSync(new URL('../garage-conversion-cornwall/thank-you/index.html', import.meta.url), 'utf8');
+    assert.ok(deployedContract.includes("KEY = 'wren_lead_garage_cornwall'"));
+    assert.equal(values.has('wren_lead_garage'), false);
     assert.ok(deployedContract.includes(`OFFER = '${record.offer}'`));
     assert.equal(record.event_id, body.event_id);
     assert.equal(record.fired, false);
@@ -79,6 +81,6 @@ test('gclid falls back to Google, and upstream rejection does not navigate or re
   assert.equal(result, false);
   assert.equal(requests[0].body.source, 'google');
   assert.equal(requests[0].body.channel, 'google');
-  assert.equal(values.has('wren_lead_garage'), false);
+  assert.equal(values.has('wren_lead_garage_cornwall'), false);
   assert.deepEqual(redirects, []);
 });
