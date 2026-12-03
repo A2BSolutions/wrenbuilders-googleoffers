@@ -31,7 +31,6 @@ function productionContactValid(input) {
   const phone = typeof input.phone === 'string' ? input.phone.trim() : '';
   if (!name || name.length > 120 || !/^[+\d\s().-]{10,24}$/.test(phone) ||
     !/^(?:0|44|0044)[1-9]\d{9}$/.test(phone.replace(/\D/g, ''))) return false;
-  if (input.form === 'exit-popup') return true;
   const email = typeof input.email === 'string' ? input.email.trim() : '';
   return email.length <= 254 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) &&
     typeof input.address === 'string' && input.address.trim().length > 0 && input.address.length <= 256 &&
@@ -41,10 +40,9 @@ function productionContactValid(input) {
 
 function qaContactValid(input) {
   return input.name === qaName && /^(?:0|44)7700900100$/.test(String(input.phone).replace(/\D/g, '')) &&
-    input.gclid === 'TEST-WREN-GC' && (input.form === 'exit-popup' || (
+    input.gclid === 'TEST-WREN-GC' &&
       input.email === 'test@example.com' && input.address === '1 Test Street' &&
-      input.city === 'Truro' && /^TR1 ?1AA$/i.test(input.postcode || '')
-    ));
+      input.city === 'Truro' && /^TR1 ?1AA$/i.test(input.postcode || '');
 }
 
 module.exports = async function cornwallLead(req, res) {
@@ -87,9 +85,6 @@ module.exports = async function cornwallLead(req, res) {
   const payload = Object.fromEntries(fields.map((key) => [
     key, typeof input[key] === 'string' ? input[key].trim().slice(0, key === 'page' ? 2048 : 256) : '',
   ]));
-  for (const field of ['email', 'address', 'city', 'postcode']) {
-    if (input.form === 'exit-popup') payload[field] = '';
-  }
   page.searchParams.delete('_vercel_share');
   page.searchParams.delete('x-vercel-protection-bypass');
   page.hash = '';
