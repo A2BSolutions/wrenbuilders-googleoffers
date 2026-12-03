@@ -4,9 +4,35 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){
+  w[l]=w[l]||[];
+  w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+  var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),
+      dl=l!='dataLayer'?'&l='+l:'';
+  j.async=true;
+  j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+  f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KF4RWHHQ');
+</script>
+<!-- End Google Tag Manager -->
 <script src="./support.js"></script>
+<script type="module">
+  import { captureAttribution } from './lead.mjs';
+  try { captureAttribution(location.href, sessionStorage); } catch {}
+</script>
 </head>
 <body>
+<noscript>
+  <iframe
+    src="https://www.googletagmanager.com/ns.html?id=GTM-KF4RWHHQ"
+    height="0"
+    width="0"
+    style="display:none;visibility:hidden">
+  </iframe>
+</noscript>
 <x-dc>
 <helmet>
   <title>Garage Conversions in Cornwall With a Free AC Unit | Wren Builders Ltd</title>
@@ -15,7 +41,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <!-- Google Tag Manager GTM-KF4RWHHQ: developer adds the container snippet here and the noscript iframe after the opening body tag. Do not fire a lead event on this page. -->
   <style>
     @font-face{font-family:'Work Sans Fallback';src:local('Arial');size-adjust:111%;ascent-override:84%;descent-override:22%;line-gap-override:0%}
     html{scroll-behavior:smooth}
