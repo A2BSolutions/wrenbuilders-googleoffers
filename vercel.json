@@ -1,8 +1,7 @@
 {
   "redirects": [
     { "source": "/garage-conversion", "destination": "/garage-conversion/", "permanent": false },
-    { "source": "/garage-conversion/thank-you", "destination": "/garage-conversion/thank-you/", "permanent": false },
-    { "source": "/garage-conversion-cornwall/thank-you", "destination": "/garage-conversion-cornwall/thank-you/", "permanent": false }
+    { "source": "/garage-conversion/thank-you", "destination": "/garage-conversion/thank-you/", "permanent": false }
   ],
   "rewrites": [
     { "source": "/survey/kitchen-survey", "destination": "/survey/kitchen-survey.html" },
@@ -26,7 +25,6 @@
     { "source": "/kitchen/thank-you/", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
     { "source": "/garage-conversion/thank-you", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
     { "source": "/garage-conversion/thank-you/", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
-    { "source": "/garage-conversion-cornwall/thank-you/", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
     { "source": "/survey/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] },
     { "source": "/review", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] },
     { "source": "/review/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }
