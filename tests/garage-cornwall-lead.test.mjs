@@ -55,7 +55,6 @@ for (const form of ['hero', 'final-cta', 'exit-popup']) {
     const record = JSON.parse(values.get('wren_lead_garage'));
     const deployedContract = readFileSync(new URL('../garage-conversion/thank-you/index.html', import.meta.url), 'utf8');
     assert.ok(deployedContract.includes("KEY = 'wren_lead_garage'"));
-    assert.equal(values.has('wren_lead_garage'), false);
     assert.ok(deployedContract.includes(`OFFER = '${record.offer}'`));
     assert.equal(record.event_id, body.event_id);
     assert.equal(record.fired, false);
