@@ -1,5 +1,6 @@
 {
   "redirects": [
+    { "source": "/garage-conversion-cornwall", "destination": "/garage-conversion-cornwall/", "permanent": false },
     { "source": "/garage-conversion", "destination": "/garage-conversion/", "permanent": false },
     { "source": "/garage-conversion/thank-you", "destination": "/garage-conversion/thank-you/", "permanent": false }
   ],
